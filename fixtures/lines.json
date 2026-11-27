@@ -1,0 +1,48 @@
+[
+  {
+    "line": "LN-A",
+    "buyer": "buyer-a",
+    "widthMm": [
+      1000,
+      1200
+    ],
+    "gsm": [
+      110,
+      120
+    ],
+    "gradeList": [
+      "G1",
+      "G2"
+    ]
+  },
+  {
+    "line": "LN-B",
+    "buyer": "buyer-a",
+    "widthMm": [
+      950,
+      1050
+    ],
+    "gsm": [
+      120
+    ],
+    "gradeList": [
+      "G1"
+    ]
+  },
+  {
+    "line": "LN-C",
+    "buyer": "buyer-b",
+    "widthMm": [
+      1000,
+      1200
+    ],
+    "gsm": [
+      110,
+      120
+    ],
+    "gradeList": [
+      "G1",
+      "G2"
+    ]
+  }
+]

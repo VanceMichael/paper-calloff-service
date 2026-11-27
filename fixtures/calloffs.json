@@ -1,0 +1,26 @@
+[
+  {
+    "order": "O7",
+    "line": "LN-A",
+    "grade": "G1",
+    "kg": 950,
+    "needsAt": "2027-04-01T13:00:00Z",
+    "splitAllowed": true
+  },
+  {
+    "order": "O8",
+    "line": "LN-B",
+    "grade": "G1",
+    "kg": 550,
+    "needsAt": "2027-04-01T14:00:00Z",
+    "splitAllowed": false
+  },
+  {
+    "order": "O9",
+    "line": "LN-C",
+    "grade": "G2",
+    "kg": 550,
+    "needsAt": "2027-04-01T13:00:00Z",
+    "splitAllowed": false
+  }
+]

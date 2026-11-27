@@ -1,0 +1,42 @@
+[
+  {
+    "roll": "R7",
+    "warehouse": "east",
+    "lot": "LT1",
+    "grade": "G1",
+    "gsm": 120,
+    "widthMm": 1000,
+    "massKg": 600,
+    "availableAt": "2027-03-31T10:00:00Z"
+  },
+  {
+    "roll": "R8",
+    "warehouse": "west",
+    "lot": "LT2",
+    "grade": "G2",
+    "gsm": 110,
+    "widthMm": 1100,
+    "massKg": 450,
+    "availableAt": "2027-03-31T10:00:00Z"
+  },
+  {
+    "roll": "R9",
+    "warehouse": "west",
+    "lot": "LT2",
+    "grade": "G1",
+    "gsm": 120,
+    "widthMm": 1030,
+    "massKg": 550,
+    "availableAt": "2027-04-01T11:00:00Z"
+  },
+  {
+    "roll": "R10",
+    "warehouse": "south",
+    "lot": "LT3",
+    "grade": "G1",
+    "gsm": 120,
+    "widthMm": 1180,
+    "massKg": 500,
+    "availableAt": "2027-04-01T08:00:00Z"
+  }
+]

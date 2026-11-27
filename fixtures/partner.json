@@ -1,0 +1,127 @@
+{
+  "feeds": {
+    "loading": [
+      {
+        "event": "L-01",
+        "warehouse": "east",
+        "loading": "LD7",
+        "order": "O7",
+        "rolls": [
+          "R7"
+        ],
+        "state": "loaded",
+        "at": "2027-03-31T22:00:00Z"
+      },
+      {
+        "event": "L-03",
+        "warehouse": "west",
+        "loading": "LD8",
+        "order": "O7",
+        "rolls": [
+          "R8"
+        ],
+        "state": "refused",
+        "at": "2027-04-01T00:18:00Z"
+      },
+      {
+        "event": "L-02",
+        "warehouse": "west",
+        "loading": "LD8",
+        "order": "O7",
+        "rolls": [
+          "R8"
+        ],
+        "state": "submitted",
+        "at": "2027-03-31T22:05:00Z"
+      },
+      {
+        "event": "L-04",
+        "warehouse": "west",
+        "loading": "LD9",
+        "order": "O8",
+        "rolls": [
+          "R9"
+        ],
+        "state": "loaded",
+        "at": "2027-04-01T11:30:00Z"
+      }
+    ],
+    "receiving": [
+      {
+        "receipt": "GR1",
+        "revision": 1,
+        "roll": "R7",
+        "order": "O7",
+        "weighedKg": 587,
+        "decision": "accepted",
+        "at": "2027-04-01T08:00:00Z"
+      },
+      {
+        "receipt": "GR1",
+        "revision": 2,
+        "roll": "R7",
+        "order": "O7",
+        "weighedKg": 585,
+        "decision": "accepted",
+        "at": "2027-04-03T09:00:00Z"
+      },
+      {
+        "receipt": "GR2",
+        "revision": 1,
+        "roll": "R9",
+        "order": "O8",
+        "weighedKg": 550,
+        "decision": "grade-dispute",
+        "at": "2027-04-01T13:30:00Z"
+      }
+    ]
+  },
+  "exchanges": [
+    {
+      "source": "warehouse-west",
+      "op": "dispatch",
+      "ref": "LD8",
+      "replies": [
+        {
+          "http": 504,
+          "body": {
+            "state": "unknown"
+          }
+        },
+        {
+          "http": 202,
+          "body": {
+            "state": "submitted",
+            "event": "L-02"
+          }
+        }
+      ]
+    },
+    {
+      "source": "warehouse-west",
+      "op": "status",
+      "ref": "LD8",
+      "replies": [
+        {
+          "http": 200,
+          "body": {
+            "state": "submitted",
+            "rolls": [
+              "R8"
+            ]
+          }
+        },
+        {
+          "http": 200,
+          "body": {
+            "state": "refused",
+            "rolls": [
+              "R8"
+            ],
+            "event": "L-03"
+          }
+        }
+      ]
+    }
+  ]
+}

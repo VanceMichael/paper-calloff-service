@@ -1,0 +1,52 @@
+[
+  {
+    "rate": "Q1",
+    "buyer": "buyer-a",
+    "grade": "G1",
+    "from": "2027-03-01T00:00:00Z",
+    "until": "2027-04-01T00:00:00Z",
+    "quotaKg": 1000,
+    "centsPerKg": 260,
+    "revision": 1
+  },
+  {
+    "rate": "Q2",
+    "buyer": "buyer-a",
+    "grade": "G2",
+    "from": "2027-03-01T00:00:00Z",
+    "until": "2027-04-01T00:00:00Z",
+    "quotaKg": 600,
+    "centsPerKg": 250,
+    "revision": 1
+  },
+  {
+    "rate": "Q3",
+    "buyer": "buyer-a",
+    "grade": "G1",
+    "from": "2027-04-01T00:00:00Z",
+    "until": "2027-05-01T00:00:00Z",
+    "quotaKg": 800,
+    "centsPerKg": 290,
+    "revision": 1
+  },
+  {
+    "rate": "Q3",
+    "buyer": "buyer-a",
+    "grade": "G1",
+    "from": "2027-04-01T00:00:00Z",
+    "until": "2027-05-01T00:00:00Z",
+    "quotaKg": 800,
+    "centsPerKg": 285,
+    "revision": 2
+  },
+  {
+    "rate": "Q4",
+    "buyer": "buyer-b",
+    "grade": "G2",
+    "from": "2027-04-01T00:00:00Z",
+    "until": "2027-05-01T00:00:00Z",
+    "quotaKg": 1000,
+    "centsPerKg": 275,
+    "revision": 1
+  }
+]
